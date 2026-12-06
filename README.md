@@ -3,19 +3,19 @@
 ## الصف الأول المتوسط
 - **الكتاب:** https://falkalil.github.io/math-mid/grade7/
 - **الدروس التفاعلية وحدها:** https://falkalil.github.io/math-mid/grade7/lessons/
-- **تطبيق أندرويد (APK):** قريبًا
+- **تطبيق أندرويد (APK):** [download/math7.apk](download/math7.apk)
 - **نسخة بملفٍّ واحد تعمل دون إنترنت:** [download/math7-offline.html](download/math7-offline.html)
 
 ## الصف الثاني المتوسط
 - **الكتاب:** https://falkalil.github.io/math-mid/grade8/
 - **الدروس التفاعلية وحدها:** https://falkalil.github.io/math-mid/grade8/lessons/
-- **تطبيق أندرويد (APK):** قريبًا
-- **نسخة بملفٍّ واحد تعمل دون إنترنت:** قريبًا
+- **تطبيق أندرويد (APK):** [download/math8.apk](download/math8.apk)
+- **نسخة بملفٍّ واحد تعمل دون إنترنت:** [download/math8-offline.html](download/math8-offline.html)
 
 ## الصف الثالث المتوسط
 - **الكتاب:** https://falkalil.github.io/math-mid/grade9/
 - **الدروس التفاعلية وحدها:** https://falkalil.github.io/math-mid/grade9/lessons/
-- **تطبيق أندرويد (APK):** قريبًا
+- **تطبيق أندرويد (APK):** [download/math9.apk](download/math9.apk)
 - **نسخة بملفٍّ واحد تعمل دون إنترنت:** [download/math9-offline.html](download/math9-offline.html)
 
 تصميم: أ. فهد الشيخي
