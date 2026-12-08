@@ -369,6 +369,7 @@ body.reading #labDock,body.reading #labTray{display:none}
 </script>
 <script type="module" src="js/app.js"></script>
 <script src="js/offline.js"></script>
+<script src="js/pen.js"></script>
 <script>
 (function(){var msg=document.createElement('div');msg.id='extNote';msg.setAttribute('role','status');msg.setAttribute('aria-live','polite');msg.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));max-width:min(90vw,420px);background:#1f4e79;color:#fff;padding:10px 14px;border-radius:12px;font-weight:700;font-size:14px;z-index:60;display:none;text-align:center';document.body.appendChild(msg);
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-ext]');if(!b)return;e.preventDefault();var tp=document.getElementById('toolsPop');if(tp)tp.classList.remove('open');

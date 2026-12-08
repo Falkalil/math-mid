@@ -376,5 +376,6 @@ body.reading #labDock,body.reading #labTray{display:none}
 <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-ext]');if(!a)return;if(navigator.onLine===false){e.preventDefault();var t=document.getElementById('extToast');t.textContent='هذه الأداةُ تحتاجُ إلى اتّصالٍ بالإنترنت. اتّصلْ ثم أعدِ المحاولة، وبقيّةُ الكتابِ تعملُ دونَ اتّصال.';t.style.display='block';clearTimeout(window.__et);window.__et=setTimeout(function(){t.style.display='none'},4200)}var tp=document.getElementById('toolsPop');if(tp)tp.classList.remove('open')},true)</script>
 <script type="module" src="js/app.js"></script>
 <script src="js/offline.js"></script>
+<script src="js/pen.js"></script>
 </body>
 </html>
