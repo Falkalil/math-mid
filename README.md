@@ -30,4 +30,10 @@
 - **تطبيق أندرويد (APK):** [grade8-s2/download/math8s2.apk](grade8-s2/download/math8s2.apk)
 - **نسخة بملفٍّ واحد تعمل دون إنترنت:** [grade8-s2/download/math8s2-offline.html](grade8-s2/download/math8s2-offline.html)
 
+## الفصل الدراسي الثاني – الصف الثالث المتوسط
+- **الكتاب:** https://falkalil.github.io/math-mid/grade9-s2/
+- **الدروس التفاعلية وحدها:** https://falkalil.github.io/math-mid/grade9-s2/lessons/
+- **تطبيق أندرويد (APK):** [grade9-s2/download/math9s2.apk](grade9-s2/download/math9s2.apk)
+- **نسخة بملفٍّ واحد تعمل دون إنترنت:** [grade9-s2/download/math9s2-offline.html](grade9-s2/download/math9s2-offline.html)
+
 تصميم: أ. فهد الشيخي
