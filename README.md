@@ -18,4 +18,10 @@
 - **تطبيق أندرويد (APK):** [download/math9.apk](download/math9.apk)
 - **نسخة بملفٍّ واحد تعمل دون إنترنت:** [download/math9-offline.html](download/math9-offline.html)
 
+## الفصل الدراسي الثاني – الصف الأول المتوسط
+- **الكتاب:** https://falkalil.github.io/math-mid/grade7-s2/
+- **الدروس التفاعلية وحدها:** https://falkalil.github.io/math-mid/grade7-s2/lessons/
+- **تطبيق أندرويد (APK):** [grade7-s2/download/math7s2.apk](grade7-s2/download/math7s2.apk)
+- **نسخة بملفٍّ واحد تعمل دون إنترنت:** [grade7-s2/download/math7s2-offline.html](grade7-s2/download/math7s2-offline.html)
+
 تصميم: أ. فهد الشيخي
