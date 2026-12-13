@@ -5,3 +5,6 @@ conv.sh
 *.pdf
 tools/
 work9/
+.build8/
+_b7/
+_b8/
